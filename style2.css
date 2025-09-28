@@ -1,0 +1,147 @@
+body {
+    text-align: center;
+    font-family: sans-serif;
+    background-color: rgb(34, 34, 34);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.TITLES {
+    margin-bottom: 30px;
+}
+
+.form {
+    display: grid;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+/* Version desktop */
+.form {
+    grid-template-areas: 
+        'title title title title title title'
+        'price taxes ads discount Total .'
+        'count count count count count count'
+        'category category category category category category'
+        'create create create create create create'
+        'search search search search search search'
+        'bytitle bytitle bytitle bycategory bycategory .'
+        'deleteall deleteall deleteall deleteall deleteall deleteall';
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.title { grid-area: title; }
+.price { grid-area: price; }
+.taxes { grid-area: taxes; }
+.ads { grid-area: ads; }
+.discount { grid-area: discount; }
+.Total { grid-area: Total; }
+.count { grid-area: count; }
+.category { grid-area: category; }
+.create { grid-area: create; }
+.search { grid-area: search; }
+.bytitle { grid-area: bytitle; }
+.bycategory { grid-area: bycategory; }
+.deleteall { grid-area: deleteall; }
+
+.form input {
+    background-color: rgb(17, 17, 17);
+    color: white;
+    border: none;
+    outline: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 15px;
+    background-color: rgb(38, 8, 101);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+.form input:focus {
+    background-color: black;
+    z-index: 10;
+    color: white;
+    outline: none;
+    border: solid 2px black;
+    font-size: larger;
+}
+
+.v:focus {
+    margin-right: 30px;
+}
+
+/* Version tablette */
+@media (max-width: 1024px) {
+    .form {
+        grid-template-areas: 
+            'title title'
+            'price taxes'
+            'ads discount'
+            'Total .'
+            'count count'
+            'category category'
+            'create create'
+            'search search'
+            'bytitle bycategory'
+            'deleteall deleteall';
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Version mobile */
+@media (max-width: 768px) {
+    .form {
+        grid-template-areas: 
+            'title'
+            'price'
+            'taxes'
+            'ads'
+            'discount'
+            'Total'
+            'count'
+            'category'
+            'create'
+            'search'
+            'bytitle'
+            'bycategory'
+            'deleteall';
+        grid-template-columns: 1fr;
+    }
+
+    .v:focus {
+        margin-right: 0;
+    }
+}
+
+/* Améliorations pour les petits écrans */
+@media (max-width: 480px) {
+    .form input, button {
+        padding: 12px;
+    }
+    
+    .TITLES h1 {
+        font-size: 1.8rem;
+    }
+    
+    .TITLES p {
+        font-size: 0.9rem;
+    }
+}

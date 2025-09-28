@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- <meta http-equiv="refresh" content="1"> -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="TITLES">
+        <h1 class="title">CRUDS</h1>
+        <p class="name">CREATE READ UPDATE DELETE SEARCH</p>
+      </div>
+      <div class="form">
+        <input type="text" placeholder="title" class="title" required/> 
+        <input type="number" placeholder="price" class="price v" id="price" required/>
+        <input type=" number" placeholder="taxes" class="taxes v" required/>
+        <input type="number" placeholder="ads" class="ads v" />
+        <input type="number" placeholder="discount" class="discount v" required/>
+        <input type="text" value="Total: "  class="Total v" readonly required/>
+        <input type="text" placeholder="count" class="count" required/>
+        <input type="text" placeholder="category" class="category" required/>
+        <button class="create" id="create">create</button>
+        <input type="text" placeholder="search" class="search" id="search" required>
+        <button class="bytitle" id="bytitle">search by title</button>
+        <button class="bycategory" id="bycategory">search by category</button>
+        <button class="deleteall" id="deleteall">delete all (<span id="span">0</span>)</button>
+        
+      </div>
+      <div class="data">
+        <table>
+          <tr>
+            <th>ID</th>
+            <th>TITLE</th>
+            <th>PRICE</th>
+            <th>TAXES</th>
+            <th>ADS</th>
+            <th>DICOUNT</th>
+            <th>TOTAL</th> 
+            <th>COUNT</th>
+            <th>CATEGORY</th>
+            <th>UPDATE</th>
+            <th>DELETE</th>
+          </tr>
+          
+        </table>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
